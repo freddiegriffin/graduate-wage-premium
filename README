@@ -1,0 +1,30 @@
+# Graduate Wage Premium vs National Living Wage (UK, 2016–2024)
+
+## Overview
+
+This project analyses whether UK graduate starting salaries have kept pace with increases in the National Living Wage (NLW) between 2016 and 2024.
+
+Graduate salaries are converted to hourly pay and compared to the NLW to construct a "graduate wage premium" ratio.
+
+## Key Finding
+
+The graduate wage premium declined from approximately 2.1 in 2016 to around 1.6 in 2024, indicating that minimum wage growth has outpaced entry-level graduate salary growth.
+
+## Data Sources
+
+- National Living Wage rates: GOV.UK
+- Graduate starting salaries: High Fliers Graduate Market reports
+
+## Method
+
+1. Convert annual graduate salary to hourly pay (37.5 hrs/week × 52 weeks).
+2. Compute premium ratio:
+   Graduate hourly pay ÷ NLW.
+3. Visualise trends over time.
+
+## Files
+
+- `analysis/` – Data processing scripts
+- `data/raw/` – Source datasets
+- `output/` – Processed data and saved plots
+- `.qmd` file – Rendered Quarto report
